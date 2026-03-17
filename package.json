@@ -12,7 +12,8 @@
     "es:rmi": "docker compose down --rmi all",
     "es:rmi:volumes": "docker compose down --rmi all -v",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "image": "tsx ./src/image.ts"
   },
   "keywords": [],
   "author": "",
@@ -33,6 +34,7 @@
   },
   "dependencies": {
     "@elastic/elasticsearch": "^9.3.1",
+    "canvas": "^3.2.1",
     "express": "^5.2.1"
   }
 }
