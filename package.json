@@ -4,13 +4,6 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "es:up": "tsx ./src/es-compose.ts up",
-    "es:down": "tsx ./src/es-compose.ts down",
-    "es:restart": "tsx ./src/es-compose.ts restart",
-    "es:logs": "tsx ./src/es-compose.ts logs",
-    "es:ps": "tsx ./src/es-compose.ts ps",
-    "es:rmi": "docker compose down --rmi all",
-    "es:rmi:volumes": "docker compose down --rmi all -v",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "image": "tsx ./src/image.ts"
@@ -21,7 +14,6 @@
   "type": "commonjs",
   "devDependencies": {
     "@stylistic/eslint-plugin": "^4.2.0",
-    "@types/express": "^5.0.6",
     "@types/node": "^25.3.0",
     "eslint": "^9.15.0",
     "eslint-import-resolver-typescript": "^4.4.4",
@@ -33,8 +25,6 @@
     "typescript-eslint": "^8.15.0"
   },
   "dependencies": {
-    "@elastic/elasticsearch": "^9.3.1",
-    "canvas": "^3.2.1",
-    "express": "^5.2.1"
+    "canvas": "^3.2.1"
   }
 }
